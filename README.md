@@ -162,4 +162,5 @@ All config lives in `/home/pi/Shots-Alarm-Remote/.env`. Only `MQTT_USER` and `MQ
 | `MQTT_TOPIC` | `home/shots-alarm-remote/trigger` | Topic for button state |
 | `DEVICE_NAME` | `shots-alarm-remote` | Used in MQTT topics and logs |
 | `RECONNECT_S` | `5` | Seconds between reconnect attempts |
+| `HEARTBEAT_S` | `30` | Seconds between state re-publishes (so HA recovers after restart) |
 | `BLINK_HZ` | `2` | LED blink speed when not connected |
